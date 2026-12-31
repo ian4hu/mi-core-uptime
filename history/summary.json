@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 556,
-    "timeDay": 255,
-    "timeWeek": 343,
-    "timeMonth": 323,
-    "timeYear": 546,
+    "timeDay": 628,
+    "timeWeek": 383,
+    "timeMonth": 332,
+    "timeYear": 545,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.66%",
     "time": 801,
-    "timeDay": 597,
-    "timeWeek": 725,
-    "timeMonth": 707,
+    "timeDay": 781,
+    "timeWeek": 733,
+    "timeMonth": 709,
     "timeYear": 841,
     "dailyMinutesDown": {
       "2026-01-05": 29,
@@ -67,18 +67,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.mi-core.com.ico",
     "slug": "mi-core",
     "status": "down",
-    "uptime": "21.35%",
+    "uptime": "21.34%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
-    "time": 39675,
-    "timeDay": 39003,
-    "timeWeek": 39084,
-    "timeMonth": 39725,
-    "timeYear": 39675,
+    "time": 39663,
+    "timeDay": 38832,
+    "timeWeek": 39038,
+    "timeMonth": 39696,
+    "timeYear": 39663,
     "dailyMinutesDown": {
-      "2026-12-30": 338,
+      "2026-12-31": 339,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -441,8 +442,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   }
 ]
